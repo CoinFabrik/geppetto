@@ -30,7 +30,7 @@ classifiers = [
 [tool.poetry.dependencies]
 python = "^3.9"
 certifi = "^2025.1.31"
-openai = "^1.4.0"
+openai = "^2.34.0"
 python-dotenv = "^1.0.0"
 slack-bolt = "^1.18.1"
 slack-sdk = "^3.26.1"
